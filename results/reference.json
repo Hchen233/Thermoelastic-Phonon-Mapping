@@ -1,0 +1,121 @@
+{
+  "seeds": {
+    "20260927": {
+      "classification": {
+        "optimization_train": {
+          "no_phonon_accuracy_percent": 99.46153846153845,
+          "phonon_accuracy_percent": 100.0
+        },
+        "calibration": {
+          "no_phonon_accuracy_percent": 81.49379893300076,
+          "phonon_accuracy_percent": 90.46860204623664
+        },
+        "test": {
+          "no_phonon_accuracy_percent": 83.90177667311056,
+          "phonon_accuracy_percent": 87.89468839178865
+        }
+      },
+      "phonon_reconstruction": {
+        "train": {
+          "n_curves": 3072,
+          "network_rmse_cm1": 4.353983193061377,
+          "interpolation_rmse_cm1": 5.055319096583765
+        },
+        "validation": {
+          "n_curves": 1536,
+          "network_rmse_cm1": 3.8142560125800804,
+          "interpolation_rmse_cm1": 4.702370657520113
+        },
+        "test": {
+          "n_curves": 3072,
+          "network_rmse_cm1": 4.292283627634793,
+          "interpolation_rmse_cm1": 4.6854311202932974
+        }
+      }
+    },
+    "20260928": {
+      "classification": {
+        "optimization_train": {
+          "no_phonon_accuracy_percent": 99.15384615384616,
+          "phonon_accuracy_percent": 100.0
+        },
+        "calibration": {
+          "no_phonon_accuracy_percent": 81.49379893300076,
+          "phonon_accuracy_percent": 90.7295780503014
+        },
+        "test": {
+          "no_phonon_accuracy_percent": 83.90177667311056,
+          "phonon_accuracy_percent": 89.16505569363896
+        }
+      },
+      "phonon_reconstruction": {
+        "train": {
+          "n_curves": 3072,
+          "network_rmse_cm1": 4.11130181347029,
+          "interpolation_rmse_cm1": 5.055319096583765
+        },
+        "validation": {
+          "n_curves": 1536,
+          "network_rmse_cm1": 3.590746224779706,
+          "interpolation_rmse_cm1": 4.702370657520113
+        },
+        "test": {
+          "n_curves": 3072,
+          "network_rmse_cm1": 4.418412379394661,
+          "interpolation_rmse_cm1": 4.6854311202932974
+        }
+      }
+    },
+    "20260929": {
+      "classification": {
+        "optimization_train": {
+          "no_phonon_accuracy_percent": 98.84615384615385,
+          "phonon_accuracy_percent": 100.0
+        },
+        "calibration": {
+          "no_phonon_accuracy_percent": 81.49379893300076,
+          "phonon_accuracy_percent": 91.98133906094829
+        },
+        "test": {
+          "no_phonon_accuracy_percent": 83.90177667311056,
+          "phonon_accuracy_percent": 89.92681579674124
+        }
+      },
+      "phonon_reconstruction": {
+        "train": {
+          "n_curves": 3072,
+          "network_rmse_cm1": 4.226923271798582,
+          "interpolation_rmse_cm1": 5.055319096583765
+        },
+        "validation": {
+          "n_curves": 1536,
+          "network_rmse_cm1": 3.555729613964661,
+          "interpolation_rmse_cm1": 4.702370657520113
+        },
+        "test": {
+          "n_curves": 3072,
+          "network_rmse_cm1": 4.450841436204621,
+          "interpolation_rmse_cm1": 4.6854311202932974
+        }
+      }
+    }
+  },
+  "n_classes": 13,
+  "control_reference": {
+    "20260927": {
+      "optimization_train_accuracy_percent": 7.6923076923076925,
+      "calibration_accuracy_percent": 10.360516409154947,
+      "test_accuracy_percent": 8.222866611433306
+    },
+    "20260928": {
+      "optimization_train_accuracy_percent": 0.0,
+      "calibration_accuracy_percent": 0.972308829303217,
+      "test_accuracy_percent": 1.9907023842400813
+    },
+    "20260929": {
+      "optimization_train_accuracy_percent": 0.0,
+      "calibration_accuracy_percent": 0.20092842790826576,
+      "test_accuracy_percent": 0.43956549756052654
+    }
+  }
+}
