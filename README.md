@@ -1,80 +1,46 @@
-# Phonon-Spectrum Core · Marmousi 13-Class Demo
+# Thermoelastic–Phonon Mapping
 
-这是一个面向学习和复现实验流程的源码版，展示如何把声子谱补全网络接入 Marmousi 13 类矿物识别。
+Reproducible source package for phonon-spectrum reconstruction and 13-class mineral identification on a controlled Marmousi thermoelastic model.
 
-## 方法概览
+## Method
 
-项目分为两个阶段：
+The workflow has two stages:
 
-1. **声子谱补全**：输入 49 个 q 位置上的可见频率、可见掩码和 q 位置编码，用一维膨胀残差卷积网络恢复完整的中心化频率曲线。
-2. **矿物识别**：冻结声子网络，使用声子目标谱的 PCA 表示训练一个 `12 → 64 → 64 → 8` 的 MLP；最终把热弹性轨迹距离与声子表示距离融合，用于 13 类识别。
+1. A one-dimensional dilated residual network reconstructs masked phonon frequency curves from visible frequencies, a visibility mask, and q-position encoding.
+2. A frozen phonon model supplies PCA target representations for a 12 → 64 → 64 → 8 mapping MLP. Thermoelastic and phonon distances are fused for mineral identification.
 
-核心实现位于 `phonon_core/`，训练和评估入口位于仓库根目录。
+The implementation is in phonon_core/; paper-facing wrappers are in src/; runnable entry points are in the repository root and experiments/.
 
-## 目录
+## Installation
 
-```text
-phonon_core/             网络结构、数据采样、训练、表示和识别逻辑
-configs/                 两阶段训练配置
-train_phonon.py          声子谱补全训练入口
-train_marmousi13.py      13 类映射网络训练入口
-evaluate.py              训练样本、调参剖面和测试剖面评估
-test_project.py          完整交付包验收脚本
-docs/                    模型、训练、数据和许可说明
-data/                    数据来源元数据与字段说明
-licenses/                Marmousi 来源与许可记录
-models/                  模型文件放置说明
-```
+Install the dependencies listed in requirements.txt. The validated environment is recorded in environment_verified.json.
 
-## 安装
+## Reproduce the released experiment
 
-```powershell
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-python -m pip install -r requirements.txt
-```
+Download all .partNNN assets from the v1.0-submission Release, then run:
 
-## 数据与模型
+    python data/restore_data.py --parts-dir path/to/release-assets
+    python test_project.py
+    python evaluate.py --check-phonon
 
-本投稿版本包含运行核心实验所需的 `.npz` 数据分片和 `.pt` 权重。大型 `.npz` 文件位于 `v1.0-submission` Release 附件中；下载后先运行 `python data/restore_data.py --parts-dir <release-assets>` 还原数据。数据来源、派生关系和许可证说明见 `docs/DATA_AND_LICENSE.md`。
+The six validated checkpoints are included under models/phonon/ and models/marmousi13/. MANIFEST.json records the expected SHA-256 hashes after data restoration.
 
-```text
-data/q_pretraining.npz
-data/phonon_targets13.npz
-data/marmousi13.npz
-models/phonon/q_seed_20260927.pt
-models/phonon/q_seed_20260928.pt
-models/phonon/q_seed_20260929.pt
-models/marmousi13/mapper_seed_20260927.pt
-models/marmousi13/mapper_seed_20260928.pt
-models/marmousi13/mapper_seed_20260929.pt
-```
+## Training
 
-如果只学习网络结构和训练逻辑，可以直接阅读 `phonon_core/`；如果要复现论文结果，可直接运行下面的验收命令。
+    python train_phonon.py --device cpu --seeds 20260927
+    python train_marmousi13.py --seeds 20260927 --q-model-dir artifacts/retrained_phonon
+    python evaluate.py --model-dir artifacts/retrained_marmousi13 --q-model-dir artifacts/retrained_phonon --check-phonon
 
-## 运行
+The mismatched-supervision control is run with:
 
-准备好数据和权重后：
+    python evaluate.py --mismatch-control --output artifacts/mismatch_control
 
-```powershell
-python test_project.py
-python evaluate.py --check-phonon
-```
+## Reported results
 
-从头训练：
+Across seeds 20260927, 20260928, and 20260929, the saved-model Marmousi test accuracies are 87.8947%, 89.1651%, and 89.9268%; the mean is 88.9955%. Exact per-seed values and reconstruction metrics are stored in results/reference.json.
 
-```powershell
-python train_phonon.py --device cpu --seeds 20260927
-python train_marmousi13.py --seeds 20260927 --q-model-dir artifacts/retrained_phonon
-python evaluate.py --model-dir artifacts/retrained_marmousi13 --q-model-dir artifacts/retrained_phonon --check-phonon
-```
+## Data and licensing
 
-## 结果说明
-
-原始交付包在三个随机种子下的 Marmousi 测试识别率约为 87.89%、89.17% 和 89.93%，平均约 89.00%。这些数字是原实验记录，不代表在不同硬件、PyTorch 版本或数据版本上必然完全复现。
-
-## 许可证
-
-原创代码采用 MIT License。第三方数据、矿物声子谱、Marmousi 派生输入和模型权重仍需遵守各自上游条款，详见 `docs/DATA_AND_LICENSE.md`。
+Array definitions and provenance are documented in DATA.md and docs/DATA_AND_LICENSE.md. Original code is released under the MIT License. Third-party spectra, Marmousi-derived inputs, and other upstream materials remain subject to their respective terms.
 
 
