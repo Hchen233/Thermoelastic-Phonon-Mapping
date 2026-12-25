@@ -1,4 +1,4 @@
-"""Restore large NPZ inputs from the split assets of the v1.0-submission release."""
+"""Restore large NPZ inputs from the split assets of the v1.0.3-submission release."""
 
 import argparse
 from pathlib import Path
