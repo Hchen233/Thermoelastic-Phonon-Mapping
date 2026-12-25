@@ -36,7 +36,7 @@ python -m pip install -r requirements.txt
 
 ## 数据与模型
 
-出于再分发许可和 GitHub 仓库体积考虑，本源码版**不内置** `.npz` 数据和 `.pt` 权重。要运行完整训练或验收，需要把原项目中下列文件放入对应目录：
+本投稿版本包含运行核心实验所需的 `.npz` 数据和 `.pt` 权重。数据来源、派生关系和许可证说明见 `docs/DATA_AND_LICENSE.md`。
 
 ```text
 data/q_pretraining.npz
@@ -50,7 +50,7 @@ models/marmousi13/mapper_seed_20260928.pt
 models/marmousi13/mapper_seed_20260929.pt
 ```
 
-在公开这些文件前，请先确认上游数据允许再分发；详见 `docs/DATA_AND_LICENSE.md`。如果只学习网络结构和训练逻辑，可以直接阅读 `phonon_core/`，不需要下载数据。
+如果只学习网络结构和训练逻辑，可以直接阅读 `phonon_core/`；如果要复现论文结果，可直接运行下面的验收命令。
 
 ## 运行
 
@@ -73,7 +73,8 @@ python evaluate.py --model-dir artifacts/retrained_marmousi13 --q-model-dir arti
 
 原始交付包在三个随机种子下的 Marmousi 测试识别率约为 87.89%、89.17% 和 89.93%，平均约 89.00%。这些数字是原实验记录，不代表在不同硬件、PyTorch 版本或数据版本上必然完全复现。
 
-## 许可提醒
+## 许可证
 
-源码版没有替作者自动指定代码许可证；在 GitHub 公开前，请选择并添加适合的代码许可证。数据、模型权重和第三方材料分别受其上游条款约束，不能仅因为代码公开就自动获得再分发权。
+原创代码采用 MIT License。第三方数据、矿物声子谱、Marmousi 派生输入和模型权重仍需遵守各自上游条款，详见 `docs/DATA_AND_LICENSE.md`。
+
 
