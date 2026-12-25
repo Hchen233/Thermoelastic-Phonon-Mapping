@@ -1,6 +1,12 @@
 # 数据目录
 
-投稿版已包含论文核心实验所需的三个数据文件：
+由于 GitHub 普通仓库和当前上传通道对大型二进制文件有限制，论文核心数据以 Release 分片附件发布，而不是直接写入 Git 历史。下载 `v1.0-submission` Release 中的全部 `.partNNN` 文件后，运行：
+
+```powershell
+python data/restore_data.py --parts-dir path/to/release-assets
+```
+
+脚本会在 `data/` 中还原三个数据文件：
 
 - `q_pretraining.npz`：声子预训练输入；
 - `phonon_targets13.npz`：13 类目标声子谱；
