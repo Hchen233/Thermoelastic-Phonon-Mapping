@@ -1,0 +1,19 @@
+{
+  "seeds": [20260927, 20260928, 20260929],
+  "n_classes": 13,
+  "n_augmentation_per_class": 100,
+  "epochs": 1200,
+  "input_dim": 12,
+  "hidden_dim": 64,
+  "target_dim": 8,
+  "optimizer": "AdamW",
+  "learning_rate": 0.003,
+  "weight_decay": 0.0001,
+  "contrastive_temperature": 0.2,
+  "channel_bias": 0.012,
+  "point_noise": 0.003,
+  "pca_training_segments": 4096,
+  "dynamic_weights": [0.0, 0.0003, 0.003, 0.03],
+  "output_weights": [0.0, 0.003, 0.01, 0.03, 0.1, 0.3, 1.0, 3.0, 10.0, 30.0, 100.0, 300.0],
+  "operating_point_selection": "dynamic weight from baseline calibration accuracy; fusion weight from correct-model calibration accuracy; ties choose smaller weight"
+}

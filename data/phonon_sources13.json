@@ -1,0 +1,177 @@
+[
+  {
+    "mineral": "forsterite",
+    "formula": "Mg2SiO4",
+    "space_group": "Pnma",
+    "mp_id": "mp-2895",
+    "source": "NIMS PhononDB",
+    "dataset_url": "https://mdr.nims.go.jp/datasets/0995462c-07bb-441d-8ce3-833074139ad0",
+    "sha256": "d68852c2e724a055cfa05b423c86ef7e5b1af8dfe90aa12a4aec84209bb4e390",
+    "bytes": 233746,
+    "license": "CC BY 4.0",
+    "class_name": "Forsterite",
+    "source_geometry": "three Gamma rays, 49 points per ray"
+  },
+  {
+    "mineral": "orthoenstatite",
+    "formula": "MgSiO3",
+    "space_group": "Pbca",
+    "mp_id": "mp-5834",
+    "source": "NIMS PhononDB",
+    "dataset_url": "https://mdr.nims.go.jp/datasets/8b48b58c-88fc-4aed-905d-a9f8328527da",
+    "sha256": "2a90d17c5e1309f161418b717f62d261e2ae941aa390b6abf56f9b48738d81fb",
+    "bytes": 263843,
+    "license": "CC BY 4.0",
+    "class_name": "Enstatite",
+    "source_geometry": "three Gamma rays, 49 points per ray"
+  },
+  {
+    "mineral": "sillimanite",
+    "formula": "Al2SiO5",
+    "space_group": "Pnma",
+    "mp_id": "mp-4934",
+    "source": "NIMS PhononDB",
+    "dataset_url": "https://mdr.nims.go.jp/datasets/252f48c1-08a8-487d-bc9f-94f70226424c",
+    "sha256": "9f7cca70428812f9a53ca49727355fb526f6f1e35b587e45fa2e6d4d260db4ab",
+    "bytes": 251184,
+    "license": "CC BY 4.0",
+    "class_name": "Sillimanite",
+    "source_geometry": "three Gamma rays, 49 points per ray"
+  },
+  {
+    "mineral": "kyanite",
+    "formula": "Al2SiO5",
+    "space_group": "P-1",
+    "mp_id": "mp-5065",
+    "source": "Phonix v2026.03.28",
+    "dataset_url": "https://phonix-db.org/ver2026.03.28/data_5001-6000/mp-5065.html",
+    "sha256": "5ca9a8a9131f9848866eb4f26db6b114df7472a6e48e57933428b2b4697027d9",
+    "bytes": 1687523,
+    "license": "CC BY 4.0",
+    "class_name": "Kyanite",
+    "source_geometry": "three Gamma rays, 49 points per ray"
+  },
+  {
+    "mineral": "calcite",
+    "formula": "CaCO3",
+    "space_group": "R-3c",
+    "mp_id": "mp-3953",
+    "source": "NIMS PhononDB",
+    "dataset_url": "https://mdr.nims.go.jp/datasets/5a1d2cfc-3845-4506-b8dd-4ae90ace8d3b",
+    "sha256": "f76825473a3a2e5b615369452d58ac28c8051d136762d6e3aab9daec080dffbd",
+    "bytes": 113670,
+    "license": "CC BY 4.0",
+    "class_name": "Calcite",
+    "source_geometry": "three Gamma rays, 49 points per ray"
+  },
+  {
+    "mineral": "aragonite",
+    "formula": "CaCO3",
+    "space_group": "Pnma",
+    "mp_id": "mp-4626-2",
+    "source": "Phonix v2026.03.28",
+    "dataset_url": "https://phonix-db.org/ver2026.03.28/data_4001-5000/mp-4626-2.html",
+    "sha256": "c323f6acbc0ad2e3f0aa82b21420be281cc85cdcc790c22b7b32d9709c641d36",
+    "bytes": 26718816,
+    "license": "CC BY 4.0",
+    "class_name": "Aragonite",
+    "source_geometry": "three Gamma rays, 49 points per ray"
+  },
+  {
+    "mineral": "magnesite",
+    "formula": "MgCO3",
+    "space_group": "R-3c",
+    "mp_id": "mp-5348",
+    "source": "NIMS PhononDB",
+    "dataset_url": "https://mdr.nims.go.jp/datasets/461961af-f73e-4665-9e6e-2c17a2b0bb4b",
+    "sha256": "63ea016e42e7673cc9242506af8cc45b01de9662717ca20eefafddc9f37511dc",
+    "bytes": 120997,
+    "license": "CC BY 4.0",
+    "class_name": "Magnesite",
+    "source_geometry": "three Gamma rays, 49 points per ray"
+  },
+  {
+    "mineral": "titanite",
+    "formula": "CaTiSiO5",
+    "space_group": "P-1",
+    "mp_id": "mp-6109",
+    "source": "NIMS PhononDB",
+    "dataset_url": "https://mdr.nims.go.jp/datasets/d70101fb-e96d-492e-9560-5f9a29d39c89",
+    "sha256": "3f93d460a93f18fab27683213fe4ba969875c9f57df1e8194e43fb4928d42c81",
+    "bytes": 349198,
+    "license": "CC BY 4.0",
+    "class_name": "Titanite/Sphene",
+    "source_geometry": "three Gamma rays, 49 points per ray"
+  },
+  {
+    "class_name": "Anhydrite",
+    "formula": "CaSO4",
+    "source": "Petretto phonon archive",
+    "material_ids": [
+      "mp-4406"
+    ],
+    "segment_indices": [
+      13565,
+      13569,
+      13574
+    ],
+    "source_geometry": "three straight band-path segments, 49 points each"
+  },
+  {
+    "class_name": "Corundum",
+    "formula": "Al2O3",
+    "source": "Petretto phonon archive",
+    "material_ids": [
+      "mp-1143"
+    ],
+    "segment_indices": [
+      10703,
+      10707,
+      10711
+    ],
+    "source_geometry": "three straight band-path segments, 49 points each"
+  },
+  {
+    "class_name": "Halite",
+    "formula": "NaCl",
+    "source": "Petretto phonon archive",
+    "material_ids": [
+      "mp-22862",
+      "mp-22851"
+    ],
+    "segment_indices": [
+      3583,
+      3590,
+      14617
+    ],
+    "source_geometry": "three straight band-path segments, 49 points each"
+  },
+  {
+    "class_name": "Pyrite",
+    "formula": "FeS2",
+    "source": "Petretto phonon archive",
+    "material_ids": [
+      "mp-1522"
+    ],
+    "segment_indices": [
+      8806,
+      8811,
+      8817
+    ],
+    "source_geometry": "three straight band-path segments, 49 points each"
+  },
+  {
+    "class_name": "Rutile",
+    "formula": "TiO2",
+    "source": "Petretto phonon archive",
+    "material_ids": [
+      "mp-2657"
+    ],
+    "segment_indices": [
+      3522,
+      3526,
+      3530
+    ],
+    "source_geometry": "three straight band-path segments, 49 points each"
+  }
+]

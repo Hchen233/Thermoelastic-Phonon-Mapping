@@ -1,0 +1,25 @@
+{
+  "source_materials": 1521,
+  "retained_materials": 1519,
+  "segments": 14663,
+  "target_formula_excluded_ids": [
+    "mp-3953",
+    "mp-5348"
+  ],
+  "material_split": [
+    1201,
+    138,
+    180
+  ],
+  "segment_split": [
+    11578,
+    1347,
+    1738
+  ],
+  "raw_mode_range": [
+    6,
+    120
+  ],
+  "representation": "32 ordered frequency quantiles on each 49-point straight q segment, cm^-1",
+  "cache_sha256": "bdfad8a7da69bd11c77660f625a9f9c81910a77b873438ac51456b9e26c6509b"
+}
