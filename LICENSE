@@ -1,0 +1,9 @@
+Copyright (c) 2026 Hchen
+
+This repository does not yet declare a final open-source license.
+Please replace this file with the license selected by the authors before
+redistributing the code or using the repository as a public supplement.
+
+Third-party data, mineral spectra, Marmousi-derived inputs, and trained
+checkpoints are governed by their respective upstream terms. See
+docs/DATA_AND_LICENSE.md.

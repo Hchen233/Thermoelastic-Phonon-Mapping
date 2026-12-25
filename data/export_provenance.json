@@ -1,0 +1,33 @@
+{
+  "prepared_data_export": "2026-10-01",
+  "classes": [
+    "Forsterite",
+    "Enstatite",
+    "Sillimanite",
+    "Kyanite",
+    "Calcite",
+    "Aragonite",
+    "Magnesite",
+    "Titanite/Sphene",
+    "Anhydrite",
+    "Corundum",
+    "Halite",
+    "Pyrite",
+    "Rutile"
+  ],
+  "material_split": [
+    1201,
+    138,
+    180
+  ],
+  "n_optimizer_samples_per_seed": 1300,
+  "n_calibration_pixels": 43299,
+  "n_test_pixels": 43452,
+  "upstream_sha256": {
+    "q_pretraining_input": "bdfad8a7da69bd11c77660f625a9f9c81910a77b873438ac51456b9e26c6509b",
+    "source_spectra_input": "6ed62b319b9526fd622fa1d2ec8c552d1a86727872cf8e8efa86779294230962",
+    "mapper_validation_record": "45aed9d3e02f9bd4b88f9165f454d0e77763812f5f949ffaf473ed362549847a",
+    "mineral_database": "21acab56b4ba721cb0f95c3ba34b5772f59b564f1583039914ac854dc1fbe017",
+    "thermal_support_table": "16a665a33c6b748e13b8009a35a566e8c9ecf02787e596147a1e467101c0557b"
+  }
+}

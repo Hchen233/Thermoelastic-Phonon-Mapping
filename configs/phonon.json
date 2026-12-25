@@ -1,0 +1,18 @@
+{
+  "threads": 4,
+  "points": 49,
+  "quantiles": 32,
+  "frequency_scale_cm1": 50.0,
+  "training": {
+    "steps": 1800,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "validation_every": 100,
+    "validation_curves": 1536,
+    "test_curves": 3072,
+    "hidden": 32,
+    "gap_range": [0.1, 0.4],
+    "noise_range_cm1": [1.0, 8.0],
+    "slope_loss": 0.15
+  }
+}

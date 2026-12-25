@@ -1,0 +1,14 @@
+mineral_name,rho_kg_m3,bulk_modulus_gpa,shear_modulus_gpa,bulk_pressure_derivative,shear_pressure_derivative,thermal_gruneisen,thermal_expansivity,anderson_gruneisen
+Forsterite,3222,127.0,81.6,4.2,1.6,1.29,6.13e-05,5.5
+Enstatite,3196,108.0,77.9,6.6,1.9,0.95,5.05e-05,7.55
+Sillimanite,3249,171.0,93.0,4.0,0.91,0.51,2.21e-05,4.51
+Kyanite,3670,156.0,85.1,5.6,0.91,1.01,4.04e-05,6.61
+Calcite,2713,73.5,32.0,4.0,0.73,0.73,4.4e-05,4.73
+Aragonite,2931,67.4,38.5,4.0,0.95,1.59,0.000115,5.59
+Magnesite,3007,97.1,58.0,5.44,1.0,1.58,6.48e-05,3.3
+Titanite/Sphene,3523,123.0,67.0,4.0,0.91,0.94,4.2e-05,4.94
+Anhydrite,2960,5.44,29.0,4.19,8.89,0.95,8.37e-05,5.14
+Corundum,3982,252.0,163.0,4.0,1.08,1.55,4.19e-05,5.55
+Halite,2160,23.8,14.9,5.0,1.04,4.21,0.000316,9.21
+Pyrite,5010,139.0,112.0,6.0,3.0,1.76,5.95e-05,7.76
+Rutile,4245,210.0,113.0,4.0,0.9,1.82,4.43e-05,5.82

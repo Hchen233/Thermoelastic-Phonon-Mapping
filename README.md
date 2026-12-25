@@ -77,4 +77,3 @@ python evaluate.py --model-dir artifacts/retrained_marmousi13 --q-model-dir arti
 
 源码版没有替作者自动指定代码许可证；在 GitHub 公开前，请选择并添加适合的代码许可证。数据、模型权重和第三方材料分别受其上游条款约束，不能仅因为代码公开就自动获得再分发权。
 
-
