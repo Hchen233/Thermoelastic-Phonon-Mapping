@@ -1,5 +1,7 @@
 # Checkpoints
 
-Trained model weights are intentionally not included in the public source
-release. Add them here only after confirming that the training data and
-derived checkpoints may be redistributed.
+Trained model weights are included under `models/phonon/` and
+`models/marmousi13/`. This directory remains as a paper-oriented structure
+placeholder; the validated checkpoints are kept under `models/` for direct
+compatibility with the training and evaluation scripts.
+
