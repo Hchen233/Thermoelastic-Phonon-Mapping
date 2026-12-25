@@ -1,0 +1,156 @@
+{
+  "generated_on": "2026-12-25",
+  "files": [
+    {
+      "path": "configs/marmousi13.json",
+      "bytes": 676,
+      "sha256": "7272c333dccbd9b586fe26773ecc798f17bc721be50557235b7afdcdac56d5a9"
+    },
+    {
+      "path": "configs/phonon.json",
+      "bytes": 366,
+      "sha256": "199d64e6bb43b917cef7320b2298b7d25f12dffa21836960d7d9cb16330939f7"
+    },
+    {
+      "path": "data/q_pretraining.npz",
+      "bytes": 74534524,
+      "sha256": "bdfad8a7da69bd11c77660f625a9f9c81910a77b873438ac51456b9e26c6509b"
+    },
+    {
+      "path": "data/phonon_targets13.npz",
+      "bytes": 182006,
+      "sha256": "11f6263182f4b03d481785fa06aa213254ab042f7e5a85c87a3ab9889f3227d4"
+    },
+    {
+      "path": "data/marmousi13.npz",
+      "bytes": 48271381,
+      "sha256": "ac5f771ebf4de0b381a1bc89c5cf97511c8f4adb7d37ed9de94872dfb0e9a904"
+    },
+    {
+      "path": "data/mineral_properties13.csv",
+      "bytes": 868,
+      "sha256": "8146957f57a7ba176cac70dc515379bfd0c36b6a48c11d53b733571801dfaefb"
+    },
+    {
+      "path": "data/phonon_sources13.json",
+      "bytes": 5330,
+      "sha256": "9bc545c21ee3f9cdeb3510710d1de628f47544a099535d4400c422efb633673e"
+    },
+    {
+      "path": "data/pretraining_metadata.json",
+      "bytes": 509,
+      "sha256": "8a431580ddf2f2d7b04a46882632631f1288d37ba739a474b51f36599e38e78b"
+    },
+    {
+      "path": "data/export_provenance.json",
+      "bytes": 969,
+      "sha256": "425d5cba88b2e740afe08a71b334c6fde317701a199e96c5ba323f27ef955c92"
+    },
+    {
+      "path": "data/restore_data.py",
+      "bytes": 1360,
+      "sha256": "474b460b3de36337def6a618f738fafe1fc62b2d65e2505fdef61c9565b74f2c"
+    },
+    {
+      "path": "DATA.md",
+      "bytes": 3631,
+      "sha256": "d62843f16a0b91c718a6e06a216dff0279a3f08c141a2a056caab152c2034069"
+    },
+    {
+      "path": "environment_verified.json",
+      "bytes": 273,
+      "sha256": "7320867c79c8e6a925739487d2a7971c29f83525f762a169c6bff5b435abf66d"
+    },
+    {
+      "path": "evaluate.py",
+      "bytes": 4010,
+      "sha256": "ede046f5c0403ca9034b4be13cfb6752719a6443bf4ee0303c721f70fc46c9c8"
+    },
+    {
+      "path": "licenses/Marmousi_LICENSE.txt",
+      "bytes": 19050,
+      "sha256": "1aaf0648e34e568b31c2f1511958c1915a164511989c693fc133e82a10e557cb"
+    },
+    {
+      "path": "licenses/Marmousi_SOURCE.txt",
+      "bytes": 3404,
+      "sha256": "02d9f7bde15bf070a4826b7080130669e8c3c1ac894c97c6be5a1e2223c4d624"
+    },
+    {
+      "path": "models/marmousi13/mapper_seed_20260927.pt",
+      "bytes": 27138,
+      "sha256": "d69ac903f9f7076b3c7549fd18ed8e906906e83d3873bb387f044ac6c767860c"
+    },
+    {
+      "path": "models/marmousi13/mapper_seed_20260928.pt",
+      "bytes": 27138,
+      "sha256": "c64e32d1857db4dfe448e561e5224245eb554bf125b60dc08295af84446ddb32"
+    },
+    {
+      "path": "models/marmousi13/mapper_seed_20260929.pt",
+      "bytes": 27138,
+      "sha256": "a667e1293dc532c84bbe2dfb815615034afb2762ae825d993d4080814788271a"
+    },
+    {
+      "path": "models/phonon/q_seed_20260927.pt",
+      "bytes": 109223,
+      "sha256": "5b8e34554fa735ad0ada5d3b0ddb1a7882f9826e640d08d7ed87b747e9ab6d4e"
+    },
+    {
+      "path": "models/phonon/q_seed_20260928.pt",
+      "bytes": 109223,
+      "sha256": "7ecc07d85c640ed77f93a8d63baa26c8bea4f6679f36f8331d79d111312ab437"
+    },
+    {
+      "path": "models/phonon/q_seed_20260929.pt",
+      "bytes": 109223,
+      "sha256": "5a7fac667784e1ca78f477718201d5f7ab15c30b4e91450ffa253356afe6700f"
+    },
+    {
+      "path": "phonon_core/__init__.py",
+      "bytes": 63,
+      "sha256": "ca3b449ba6b372427bab4318a296eb17d6ded7eb1394b794c50a22928aad6876"
+    },
+    {
+      "path": "phonon_core/models.py",
+      "bytes": 965,
+      "sha256": "483a712458bfd12470808c2042d5eda28a913e69167730a5373b59907f72a650"
+    },
+    {
+      "path": "phonon_core/pretraining.py",
+      "bytes": 6012,
+      "sha256": "19527a83c72b3d8cdb60478ecc8c03e18a4a79c19eacb0dffd96e2650141948d"
+    },
+    {
+      "path": "phonon_core/recognition.py",
+      "bytes": 5066,
+      "sha256": "c05de7d0fbbfc58cff4827f3a0198e7966f7ad23b775b0f0d58da9978cb27a27"
+    },
+    {
+      "path": "phonon_core/representation.py",
+      "bytes": 1532,
+      "sha256": "a71c418af8230d6d1ac842d81613a9a90c219da98c3adf582801b65d2e95786e"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 115,
+      "sha256": "c0b1aeb24fcbd6800d0711331845a0e389d49d0460baa64115d4e507ff9f6ae5"
+    },
+    {
+      "path": "test_project.py",
+      "bytes": 2622,
+      "sha256": "f8f6a4967a735309c778cdc8568354d8cf28d53bc5488592df5d64b5fd1b22bf"
+    },
+    {
+      "path": "train_marmousi13.py",
+      "bytes": 3776,
+      "sha256": "9efd301978e64759ed1c02de452fe068c42c227379d15121dae292e36357a562"
+    },
+    {
+      "path": "train_phonon.py",
+      "bytes": 1379,
+      "sha256": "b465e5ba2860827a8a3d9103d7f889aad9214c3afc35c50007c6cf24d491169a"
+    }
+  ]
+}
+
