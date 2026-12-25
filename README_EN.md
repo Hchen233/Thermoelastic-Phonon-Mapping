@@ -17,7 +17,7 @@ Install the dependencies listed in requirements.txt. The validated environment i
 
 ## Reproduce the released experiment
 
-Download all .partNNN assets from the v1.0-submission Release, then run:
+Download all .partNNN assets from the v1.0.3-submission Release, then run:
 
     python data/restore_data.py --parts-dir path/to/release-assets
     python test_project.py
