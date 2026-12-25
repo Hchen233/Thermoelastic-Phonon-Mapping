@@ -36,7 +36,7 @@ python -m pip install -r requirements.txt
 
 ## 数据与模型
 
-本投稿版本包含运行核心实验所需的 `.npz` 数据和 `.pt` 权重。数据来源、派生关系和许可证说明见 `docs/DATA_AND_LICENSE.md`。
+本投稿版本包含运行核心实验所需的 `.npz` 数据分片和 `.pt` 权重。大型 `.npz` 文件位于 `v1.0-submission` Release 附件中；下载后先运行 `python data/restore_data.py --parts-dir <release-assets>` 还原数据。数据来源、派生关系和许可证说明见 `docs/DATA_AND_LICENSE.md`。
 
 ```text
 data/q_pretraining.npz
