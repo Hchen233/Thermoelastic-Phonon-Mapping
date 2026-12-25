@@ -1,6 +1,6 @@
 # 数据目录
 
-由于 GitHub 普通仓库和当前上传通道对大型二进制文件有限制，论文核心数据以 Release 分片附件发布，而不是直接写入 Git 历史。下载 `v1.0.1-submission` Release 中的全部 `.partNNN` 文件后，运行：
+由于 GitHub 普通仓库和当前上传通道对大型二进制文件有限制，论文核心数据以 Release 分片附件发布，而不是直接写入 Git 历史。下载 `v1.0.3-submission` Release 中的全部 `.partNNN` 文件后，运行：
 
 ```powershell
 python data/restore_data.py --parts-dir path/to/release-assets
