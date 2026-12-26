@@ -55,7 +55,13 @@ def evaluate_project(model_dir=ROOT/'models/marmousi13', q_dir=ROOT/'models/phon
 
 
 def main():
+    import sys
+    if '--legacy' not in sys.argv:
+        from evaluate_paper import main as paper_main
+        paper_main()
+        return
     parser = argparse.ArgumentParser()
+    parser.add_argument('--legacy', action='store_true', help='Evaluate the original benchmark, not manuscript Figure 6.')
     parser.add_argument('--model-dir', type=Path, default=ROOT/'models/marmousi13')
     parser.add_argument('--q-model-dir', type=Path, default=ROOT/'models/phonon')
     parser.add_argument('--output', type=Path, default=ROOT/'artifacts/evaluation')

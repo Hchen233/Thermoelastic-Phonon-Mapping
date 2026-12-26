@@ -18,14 +18,15 @@ ROOT = Path(__file__).resolve().parent
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument('--seeds', nargs='+', type=int, default=[20260927, 20260928, 20260929])
+    parser.add_argument('--seeds', nargs='+', type=int, default=[20260928])
+    parser.add_argument('--data', type=Path, default=ROOT/'data/marmousi13_continuous.npz')
     parser.add_argument('--q-model-dir', type=Path, default=ROOT/'models/phonon')
     parser.add_argument('--output', type=Path, default=ROOT/'artifacts/retrained_marmousi13')
     parser.add_argument('--threads', type=int, default=4)
     args = parser.parse_args()
     torch.set_num_threads(args.threads)
     args.output.mkdir(parents=True, exist_ok=True)
-    data = load_arrays(ROOT/'data/marmousi13.npz')
+    data = load_arrays(args.data)
     q_data = load_arrays(ROOT/'data/q_pretraining.npz')
     q_targets = load_arrays(ROOT/'data/phonon_targets13.npz')['curves_cm1']
     cfg = json.loads((ROOT/'configs/marmousi13.json').read_text(encoding='utf-8'))

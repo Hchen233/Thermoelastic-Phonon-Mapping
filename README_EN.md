@@ -1,46 +1,49 @@
 # Thermoelastic–Phonon Mapping
 
-Reproducible source package for phonon-spectrum reconstruction and 13-class mineral identification on a controlled Marmousi thermoelastic model.
+Code and frozen models for the manuscript's continuous-strata mineral identification experiment.
 
-## Method
+## Reproduce the manuscript
 
-The workflow has two stages:
+    python -m pip install -r requirements.txt
+    python test_project.py
+    python evaluate.py
 
-1. A one-dimensional dilated residual network reconstructs masked phonon frequency curves from visible frequencies, a visibility mask, and q-position encoding.
-2. A frozen phonon model supplies PCA target representations for a 12 → 64 → 64 → 8 mapping MLP. Thermoelastic and phonon distances are fused for mineral identification.
+The continuous_strata_v1 dataset and both Figure 6 checkpoints are included. No Release download is needed for these commands.
 
-The implementation is in phonon_core/; paper-facing wrappers are in src/; runnable entry points are in the repository root and experiments/.
+| Method | Correct / test pixels | Accuracy |
+|---|---:|---:|
+| Thermoelastic distance | 34614 / 43452 | 79.660315% |
+| Matched phonon fusion | 38705 / 43452 | 89.075301% |
+| Class-deranged control | 988 / 43452 | 2.273773% |
 
-## Installation
+These are the manuscript's 79.66%, 89.08%, and 2.27% for mapper seed 20260928 and observation seed 20261008. The 89.08% is a single-seed result. It is not the three-seed mean. Outputs are in artifacts/paper_evaluation/. Reference counts: results/paper_reference.json.
 
-Install the dependencies listed in requirements.txt. The validated environment is recorded in environment_verified.json.
+## Protocol
 
-## Reproduce the released experiment
+Input: synthetic 25-state thermoelastic trajectories on a continuous 13-class Marmousi-derived geometry. The left calibration pixels select the distance and fusion weights; the right 43452 rock pixels are held out. Predictions receive no spatial cleanup. The mismatch model uses a fixed class derangement with the original decoding dictionary and matched-model fusion weight. See docs/PAPER_PROTOCOL.md.
 
-Download all .partNNN assets from the v1.0.4-submission Release, then run:
+## Retraining and data generation
+
+Optional upstream NPZ inputs are available as eight binary parts from the historical [v1.0.4-submission Release](https://github.com/Hchen233/Thermoelastic-Phonon-Mapping/releases/tag/v1.0.4-submission).
 
     python data/restore_data.py --parts-dir path/to/release-assets
-    python test_project.py
-    python evaluate.py --check-phonon
+    python train_phonon.py --device cpu --seeds 20260928
+    python train_marmousi13.py --seeds 20260928 --q-model-dir artifacts/retrained_phonon
+    python train_mismatch.py --model-dir artifacts/retrained_marmousi13
+    python evaluate.py --model-dir artifacts/retrained_marmousi13
 
-The six validated checkpoints are included under models/phonon/ and models/marmousi13/. MANIFEST.json records the expected SHA-256 hashes after data restoration.
+The exact manuscript counts are verified using the supplied frozen checkpoints. New training may depend on runtime numerical behavior. To regenerate the continuous observations from the original inputs and supplied geometry, run python generate_section_data.py; outputs go to results/regenerated_section/.
 
-## Training
+## Historical experiment
 
-    python train_phonon.py --device cpu --seeds 20260927
-    python train_marmousi13.py --seeds 20260927 --q-model-dir artifacts/retrained_phonon
-    python evaluate.py --model-dir artifacts/retrained_marmousi13 --q-model-dir artifacts/retrained_phonon --check-phonon
+The original data/marmousi13.npz and results/reference.json are retained as a historical benchmark. They give 83.9018%, 88.9955%, and 3.5510% across three seeds and do not describe Figure 6. After restoring upstream data, run:
 
-The mismatched-supervision control is run with:
+    python evaluate.py --legacy --check-phonon
 
-    python evaluate.py --mismatch-control --output artifacts/mismatch_control
+The spectral reconstruction and original mapping-regression experiments also use these upstream inputs.
 
-## Reported results
+## Licensing
 
-Across seeds 20260927, 20260928, and 20260929, the saved-model Marmousi test accuracies are 87.8947%, 89.1651%, and 89.9268%; the mean is 88.9955%. Exact per-seed values and reconstruction metrics are stored in results/reference.json.
-
-## Data and licensing
-
-Array definitions and provenance are documented in DATA.md and docs/DATA_AND_LICENSE.md. Original code is released under the MIT License. Third-party spectra, Marmousi-derived inputs, and other upstream materials remain subject to their respective terms.
+Original code: MIT. Third-party data retain upstream terms; see DATA.md and licenses/. The upstream Petretto redistribution terms remain to be verified. MIT does not relicense third-party spectra.
 
 

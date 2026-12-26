@@ -15,6 +15,20 @@ ROOT = Path(__file__).resolve().parent
 
 
 def main():
+    import sys
+    if '--legacy' not in sys.argv:
+        from test_paper import main as paper_test
+        manifest = json.loads((ROOT/'MANIFEST.json').read_text(encoding='utf-8'))
+        for entry in manifest['files']:
+            if entry.get('profile') == 'legacy':
+                continue
+            path = ROOT/entry['path']
+            assert path.is_file(), f'Missing: {path}'
+            raw = path.read_bytes()
+            assert len(raw) == entry['bytes'], f'Changed size: {path}'
+            assert hashlib.sha256(raw).hexdigest() == entry['sha256'], f'Changed: {path}'
+        paper_test()
+        return
     torch.set_num_threads(4)
     manifest = json.loads((ROOT/'MANIFEST.json').read_text(encoding='utf-8'))
     for entry in manifest['files']:

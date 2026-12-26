@@ -1,0 +1,10 @@
+{
+  "benchmark_version": "continuous_strata_v1",
+  "seed": 20260928,
+  "observation_seed": 20261008,
+  "pixel_metrics": {
+    "no_phonon": {"n_pixels": 43452, "n_correct": 34614, "accuracy_percent": 79.66031483015742},
+    "correct_phonon": {"n_pixels": 43452, "n_correct": 38705, "accuracy_percent": 89.07530148209518},
+    "mismatched_phonon": {"n_pixels": 43452, "n_correct": 988, "accuracy_percent": 2.273773359108902}
+  }
+}

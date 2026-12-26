@@ -1,6 +1,42 @@
 {
-  "generated_on": "2026-12-25",
+  "benchmark": "continuous_strata_v1",
+  "primary_seed": 20260928,
   "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 8,
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 93,
+      "sha256": "250a4b8e5875f54b548912ac85746b756e7c03b034aac90fa939dcc0a1f28145"
+    },
+    {
+      "path": "DATA.md",
+      "bytes": 1673,
+      "sha256": "d0c9822fd00eb27fbf3381de65082cd5ffbfe49322553d7eab169735ad9c68a2"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1229,
+      "sha256": "401b768474b8c54d45f0ca0a692903ddaf25336151f4a915c7cd2b76b628b322"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2818,
+      "sha256": "39dff356b84824a811967d7711b18aab413be2ef0f3c9e2463ae3e41d6e032d4"
+    },
+    {
+      "path": "README_EN.md",
+      "bytes": 2818,
+      "sha256": "39dff356b84824a811967d7711b18aab413be2ef0f3c9e2463ae3e41d6e032d4"
+    },
+    {
+      "path": "checkpoints/README.md",
+      "bytes": 284,
+      "sha256": "a3311dff032fc1642a907c96c70110aa6b8b4c630d031b6ffdcf3d296a461811"
+    },
     {
       "path": "configs/marmousi13.json",
       "bytes": 676,
@@ -12,69 +48,144 @@
       "sha256": "199d64e6bb43b917cef7320b2298b7d25f12dffa21836960d7d9cb16330939f7"
     },
     {
-      "path": "data/q_pretraining.npz",
-      "bytes": 74534524,
-      "sha256": "bdfad8a7da69bd11c77660f625a9f9c81910a77b873438ac51456b9e26c6509b"
-    },
-    {
-      "path": "data/phonon_targets13.npz",
-      "bytes": 182006,
-      "sha256": "11f6263182f4b03d481785fa06aa213254ab042f7e5a85c87a3ab9889f3227d4"
-    },
-    {
-      "path": "data/marmousi13.npz",
-      "bytes": 48271381,
-      "sha256": "ac5f771ebf4de0b381a1bc89c5cf97511c8f4adb7d37ed9de94872dfb0e9a904"
-    },
-    {
-      "path": "data/mineral_properties13.csv",
-      "bytes": 868,
-      "sha256": "8146957f57a7ba176cac70dc515379bfd0c36b6a48c11d53b733571801dfaefb"
-    },
-    {
-      "path": "data/phonon_sources13.json",
-      "bytes": 5330,
-      "sha256": "9bc545c21ee3f9cdeb3510710d1de628f47544a099535d4400c422efb633673e"
-    },
-    {
-      "path": "data/pretraining_metadata.json",
-      "bytes": 509,
-      "sha256": "8a431580ddf2f2d7b04a46882632631f1288d37ba739a474b51f36599e38e78b"
+      "path": "data/README.md",
+      "bytes": 457,
+      "sha256": "b38c3b7e1e8af12fa4060bfab9573eaf6bb0cb23927011d2ba689f503b10bb4f"
     },
     {
       "path": "data/export_provenance.json",
-      "bytes": 969,
-      "sha256": "425d5cba88b2e740afe08a71b334c6fde317701a199e96c5ba323f27ef955c92"
+      "bytes": 937,
+      "sha256": "68e08a66f5cafa6f55436d3458731b8966e14bba833ebb26f793898ad2e9b9af"
+    },
+    {
+      "path": "data/marmousi13_continuous.npz",
+      "bytes": 22325095,
+      "sha256": "1860b312223d401d161a3ca85093a843c203e4d78f7e34d56107b5d756730102"
+    },
+    {
+      "path": "data/mineral_properties13.csv",
+      "bytes": 854,
+      "sha256": "0263b891097695e67af52b02d485e28fa09a6ad3ec28a0f5d9ef3023087490a5"
+    },
+    {
+      "path": "data/phonon/README.md",
+      "bytes": 211,
+      "sha256": "6e48997f018e5bc99780dba1a90f7a421c3f06c5309d5ec0c47a7536bbf107c3"
+    },
+    {
+      "path": "data/phonon_sources13.json",
+      "bytes": 5154,
+      "sha256": "161681d478fb1c5159e0502ca4ecee5e171a16426acb1c757fa6f19f65250994"
+    },
+    {
+      "path": "data/pretraining_metadata.json",
+      "bytes": 485,
+      "sha256": "75fead61ee6708752b90973b1ae7c27899cd9cc3cf25192de9e24bb4b6745924"
     },
     {
       "path": "data/restore_data.py",
-      "bytes": 1364,
-      "sha256": "941c8468ef924aad132d0a62477b81fbf0fcd2f3b2b9fb4d40b25704dcda8857"
+      "bytes": 1363,
+      "sha256": "a350362a99c9f5d3810f4d7918c967bcd166bb714eea7d06fb86c429865a6f11"
     },
     {
-      "path": "DATA.md",
-      "bytes": 3633,
-      "sha256": "4e4202d8519e5f55d3e2def51c928e7cad3866a782818c33342744abd941bf10"
+      "path": "data/section_geometry.npz",
+      "bytes": 85394,
+      "sha256": "1d217b4dbfa613496f5b8a955747b65bbe964fbb3eaa3b9bea798ce8c347eb03"
+    },
+    {
+      "path": "data/synthetic_model/README.md",
+      "bytes": 168,
+      "sha256": "20bee578e91b6d8066a3bca564f5a67c90a76d66d69f315c50aa674a0e1dc695"
+    },
+    {
+      "path": "data/thermoelastic/README.md",
+      "bytes": 184,
+      "sha256": "dab6a98e460dece0b0dee75969bcf767a03596d71e5f550d39d1aa986f240ff9"
+    },
+    {
+      "path": "docs/DATA_AND_LICENSE.md",
+      "bytes": 676,
+      "sha256": "fe87856fa1048bf1ad706e12b66f9f846ba13c1b9156044e970aeefa020be9c8"
+    },
+    {
+      "path": "docs/MODEL_AND_TRAINING.md",
+      "bytes": 1730,
+      "sha256": "eccd91694bc68a83acdc63decdbf7206103f07ac717d90f21698620adf535ca6"
+    },
+    {
+      "path": "docs/PAPER_PROTOCOL.md",
+      "bytes": 1768,
+      "sha256": "8d2707dc9f7baebe978607aa6e592e06c82f8f67ae853334959b6bf44491e4eb"
     },
     {
       "path": "environment_verified.json",
-      "bytes": 275,
-      "sha256": "fa798b2e0b04571a9a7d2512292d2df73e4314d80c502e9a9252da372ddf5aa3"
+      "bytes": 265,
+      "sha256": "cb579da804a8330d54a5899a0dd25a46868f0e0c0b877bd5c2378ef2a5ca09df"
     },
     {
       "path": "evaluate.py",
-      "bytes": 4010,
-      "sha256": "ede046f5c0403ca9034b4be13cfb6752719a6443bf4ee0303c721f70fc46c9c8"
+      "bytes": 4273,
+      "sha256": "2ad69dfecaeb955270887caf5a96ad08c4d8df6222ff76993a35ba9bb7ad17b2"
+    },
+    {
+      "path": "evaluate_paper.py",
+      "bytes": 3018,
+      "sha256": "1058dc9ff3a3e47a773fc014a92c8a07f5dfd77b669296d2bc4101942fdfb77c"
+    },
+    {
+      "path": "experiments/README.md",
+      "bytes": 541,
+      "sha256": "00ef2493e41d40d8e9c0decf66c5f07f7d3fa324014bfc47cb27f2b7bfd15347"
+    },
+    {
+      "path": "experiments/identification_test.py",
+      "bytes": 251,
+      "sha256": "008722a7cda3132e57dca193d73e138219c770d9b01856da0b87b062d10c4f22"
+    },
+    {
+      "path": "experiments/random_pairing.py",
+      "bytes": 242,
+      "sha256": "dd68f12befdd1eb73fbc9df0fb920e5a1781995a42e8114698c1c3cf594a5a73"
+    },
+    {
+      "path": "experiments/train_mapping.py",
+      "bytes": 253,
+      "sha256": "88d5929eb03af3a64ec99908d704c1e22d6df4a90cc09c8868eca1e45b5e2f01"
+    },
+    {
+      "path": "experiments/train_phonon.py",
+      "bytes": 240,
+      "sha256": "972abf5d2a837698d258bcf5287e306928b39d069d7a13fc7889364e12506df4"
+    },
+    {
+      "path": "figures/README.md",
+      "bytes": 192,
+      "sha256": "f7d13ac92691bb8923a1de96c533809296c909909ac5e5991c24ca6a2f071b44"
+    },
+    {
+      "path": "generate_section_data.py",
+      "bytes": 4709,
+      "sha256": "561e9bcfe8e683d9c5427b9c717d3eb498fa6d4234fa4487d8e7f034bc8467ee"
     },
     {
       "path": "licenses/Marmousi_LICENSE.txt",
-      "bytes": 19050,
-      "sha256": "1aaf0648e34e568b31c2f1511958c1915a164511989c693fc133e82a10e557cb"
+      "bytes": 18653,
+      "sha256": "7de68a5b57fa4d3eb0e4f5ecfdb413635a8e12f1e5693e885567247e223ce57d"
     },
     {
       "path": "licenses/Marmousi_SOURCE.txt",
-      "bytes": 3404,
-      "sha256": "02d9f7bde15bf070a4826b7080130669e8c3c1ac894c97c6be5a1e2223c4d624"
+      "bytes": 3323,
+      "sha256": "45b305b2d8a8d8667c978cae64a3c1da01a25fb235778569866609eb3f99b7c9"
+    },
+    {
+      "path": "models/README.md",
+      "bytes": 401,
+      "sha256": "58a8868b79508da395a1d462f5866a0c4741f60d4099939ef531d2d17d250d56"
+    },
+    {
+      "path": "models/marmousi13/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
       "path": "models/marmousi13/mapper_seed_20260927.pt",
@@ -90,6 +201,21 @@
       "path": "models/marmousi13/mapper_seed_20260929.pt",
       "bytes": 27138,
       "sha256": "a667e1293dc532c84bbe2dfb815615034afb2762ae825d993d4080814788271a"
+    },
+    {
+      "path": "models/paper/mapper_seed_20260928.pt",
+      "bytes": 27138,
+      "sha256": "c64e32d1857db4dfe448e561e5224245eb554bf125b60dc08295af84446ddb32"
+    },
+    {
+      "path": "models/paper/mismatched_mapper_seed_20260928.pt",
+      "bytes": 27519,
+      "sha256": "c0ac46191dac30e40c24f65ea432e5ddbcd3c5f2563341546e7987ea471896f8"
+    },
+    {
+      "path": "models/phonon/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
       "path": "models/phonon/q_seed_20260927.pt",
@@ -132,24 +258,97 @@
       "sha256": "a71c418af8230d6d1ac842d81613a9a90c219da98c3adf582801b65d2e95786e"
     },
     {
+      "path": "reproduce.ps1",
+      "bytes": 287,
+      "sha256": "93c8cca227ec10f818b859d8cdaeef541c237369601de7b42c1e533a1ac9ecec"
+    },
+    {
       "path": "requirements.txt",
-      "bytes": 117,
-      "sha256": "559845a203222b66122cdc529eb7d231256ba228d57e50873e0f33dc1092954e"
+      "bytes": 130,
+      "sha256": "6ec67fa762b692f6126de802ba8f0010932a14295c6b830b51466d5dc3eed923"
+    },
+    {
+      "path": "results/paper_reference.json",
+      "bytes": 429,
+      "sha256": "4527872642a85d8803de3126f23ae021a605c00011b0e12dd3a7ef4aa8d00e0b"
+    },
+    {
+      "path": "results/reference.json",
+      "bytes": 3706,
+      "sha256": "8c614341aa6d51f01a4ad74be773926e59886e8257af727eca4fc008f658d711"
+    },
+    {
+      "path": "src/__init__.py",
+      "bytes": 64,
+      "sha256": "bcab632b6e6633a8a0c08580c9cc68b390404dc3443044fa6ad3dc795826aa1e"
+    },
+    {
+      "path": "src/mapping_network.py",
+      "bytes": 223,
+      "sha256": "56fc3ff0c0fe1ab5c74975674e6a6324470f8877f43b758788a67a5384106d68"
+    },
+    {
+      "path": "src/mineral_identification.py",
+      "bytes": 365,
+      "sha256": "df31f09049a152b8a2693d5c4044b52899ab97e08b7591396711431f82e4de0d"
+    },
+    {
+      "path": "src/phonon_features.py",
+      "bytes": 443,
+      "sha256": "b854918fdbb9449add33a26f74d32425dbedf2fd67a87db12f627620797a4bce"
+    },
+    {
+      "path": "src/phonon_network.py",
+      "bytes": 137,
+      "sha256": "3dea07792ab8dd1f18cf9a176b687fd49db632789463d3e768d992733a069d4e"
+    },
+    {
+      "path": "src/thermoelastic_features.py",
+      "bytes": 232,
+      "sha256": "9bfd5c8e9863e8721a4d28baa6bd48d37fc3a71b9c0875ef8bdcc31edfe44580"
+    },
+    {
+      "path": "test_paper.py",
+      "bytes": 805,
+      "sha256": "f2e47fe7e7095343e3cfa6a9735d86d414bcf790c29d03ccb98e5a29146c871a"
     },
     {
       "path": "test_project.py",
-      "bytes": 2622,
-      "sha256": "f8f6a4967a735309c778cdc8568354d8cf28d53bc5488592df5d64b5fd1b22bf"
+      "bytes": 3243,
+      "sha256": "ea705796e15f2d3f6fe8a7447189fda47f046c7bb5cc7eea1b5874f24310eb1e"
     },
     {
       "path": "train_marmousi13.py",
-      "bytes": 3776,
-      "sha256": "9efd301978e64759ed1c02de452fe068c42c227379d15121dae292e36357a562"
+      "bytes": 3831,
+      "sha256": "82203ea5be4abee7e15dbed1bd1f7262b53655954c826af5312f9e4aac92293c"
+    },
+    {
+      "path": "train_mismatch.py",
+      "bytes": 1409,
+      "sha256": "7812082c33e8a7f13095aff50fdd56047bc5390a5ebc3aefa127eaf62f7596a0"
     },
     {
       "path": "train_phonon.py",
       "bytes": 1379,
       "sha256": "b465e5ba2860827a8a3d9103d7f889aad9214c3afc35c50007c6cf24d491169a"
+    },
+    {
+      "path": "data/q_pretraining.npz",
+      "bytes": 74534524,
+      "sha256": "bdfad8a7da69bd11c77660f625a9f9c81910a77b873438ac51456b9e26c6509b",
+      "profile": "legacy"
+    },
+    {
+      "path": "data/phonon_targets13.npz",
+      "bytes": 182006,
+      "sha256": "11f6263182f4b03d481785fa06aa213254ab042f7e5a85c87a3ab9889f3227d4",
+      "profile": "legacy"
+    },
+    {
+      "path": "data/marmousi13.npz",
+      "bytes": 48271381,
+      "sha256": "ac5f771ebf4de0b381a1bc89c5cf97511c8f4adb7d37ed9de94872dfb0e9a904",
+      "profile": "legacy"
     }
   ]
 }

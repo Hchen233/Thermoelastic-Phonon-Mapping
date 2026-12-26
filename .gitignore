@@ -1,0 +1,5 @@
+__pycache__/
+artifacts/
+data/q_pretraining.npz
+data/marmousi13.npz
+data/phonon_targets13.npz
